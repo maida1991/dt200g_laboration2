@@ -28,7 +28,10 @@
   </header>
   <main id="innehall" tabindex="-1">
     <section class="hero" aria-labelledby="sidrubrik">
-      <img class="hero-image" src="images/web/header.png" width="579" height="193" alt="Hav med berg i bakgrunden.">
+      <picture>
+        <source srcset="images/web/header.webp" type="image/webp">
+        <img class="hero-image" src="images/web/header.png" width="579" height="193" alt="Hav med berg i bakgrunden.">
+      </picture>
       <div class="container hero-content">
         <p class="eyebrow">DT200G · Laboration 1.2</p>
         <h1 id="sidrubrik">Resor och stadsmiljöer</h1>
@@ -51,11 +54,17 @@
         </div>
         <div class="gallery">
           <figure>
-            <img src="images/web/bildserie001.jpeg" width="2000" height="1486" alt="Stadsgata med äldre hus, där en fasad har fått en turkosgrön färg, framför moderna höghus." loading="lazy">
+            <picture>
+              <source srcset="images/web/bildserie001-750.webp" type="image/webp">
+              <img src="images/web/bildserie001-750.jpg" width="750" height="557" alt="Stadsgata med äldre hus, där en fasad har fått en turkosgrön färg, framför moderna höghus." loading="lazy">
+            </picture>
             <figcaption><span class="image-number">01</span><span>En fasad i ny färg</span></figcaption>
           </figure>
           <figure>
-            <img src="images/web/bildserie002.jpeg" width="2000" height="1853" alt="Båtar i en kanal mellan stadens byggnader, med en himmel utan flygplanet." loading="lazy">
+            <picture>
+              <source srcset="images/web/bildserie002-750.webp" type="image/webp">
+              <img src="images/web/bildserie002-750.jpg" width="750" height="695" alt="Båtar i en kanal mellan stadens byggnader, med en himmel utan flygplanet." loading="lazy">
+            </picture>
             <figcaption><span class="image-number">02</span><span>En himmel utan flygplan</span></figcaption>
           </figure>
           <figure>
